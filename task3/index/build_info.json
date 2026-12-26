@@ -1,0 +1,8 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dimensions": 384,
+  "documents": 31,
+  "chunks": 31,
+  "generation_seconds": 0.328,
+  "index_file": "faiss.index"
+}
