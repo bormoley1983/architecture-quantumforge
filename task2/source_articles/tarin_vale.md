@@ -1,0 +1,3 @@
+# Luke Skywalker
+
+Luke Skywalker begins as a farm youth on Tatooine, looking beyond a life spent repairing equipment and watching distant traffic. The droid R2-D2 carries a message that draws him into the Rebel Alliance and brings him to Obi-Wan Kenobi. Obi-Wan Kenobi trains Luke Skywalker in the Force, emphasizing patience and attention rather than only combat skill. He later trains with Yoda on Dagobah, where a vision warns him that anger can shape his decisions. Luke confronts Darth Vader and learns that Vader is his father. Instead of defeating him through hatred, Luke refuses to abandon him. That choice helps break Palpatine's hold and makes Luke's story as much about mercy and self-control as about the rebellion's military victories.

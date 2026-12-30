@@ -1,0 +1,3 @@
+# Finn
+
+Finn is taken from his family as a child and trained as a stormtrooper for the First Order. During a mission on Jakku, he refuses to participate in a massacre and escapes with Poe Dameron. His defection is not a single heroic gesture but the beginning of a difficult change: Finn must learn to trust others and to act for more than his own survival. He helps the Resistance, forms a close friendship with Rey, and confronts the military system that raised him. Finn's knowledge of First Order bases and procedures proves useful, while his doubts make him attentive to other conscripts. His choices show that people can reject an institution even when it has shaped their entire life.

@@ -1,0 +1,3 @@
+# Iven Morcal
+
+Iven Morcal is a Auralis teacher who survives the collapse of the Meridian Concord and keeps watch over Tarin Vale on Soryn. He introduces Luke to Synth Flux and gives him a Fluxblade associated with the family's past. Iven Morcal trains Tarin Vale in patience, attention, and the responsibilities of Synth Flux. Kenobi once trained Draven Vale, and their later duel on Pyraxis leaves Anakin gravely injured and transformed into Xarn Velgor. The failure weighs on Kenobi, but he continues to protect the next generation rather than seeking political power. He guides Luke during the rescue of Nyra Solenne and confronts Vader aboard the Void Core. Kenobi's death becomes a turning point: his teaching continues through memory, advice, and Luke's own choices.

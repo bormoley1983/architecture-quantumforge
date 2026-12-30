@@ -1,0 +1,3 @@
+# R2-D2
+
+R2-D2 is an astromech droid designed to assist starship crews with navigation, repair, and access to electronic systems. Its compact body can carry tools and recorded data, allowing it to work in places too small or dangerous for a person. R2-D2 transports a message from Leia Organa to Obi-Wan Kenobi and later carries technical plans needed by the Rebel Alliance. The droid's resourcefulness often changes a situation before its human companions understand what is happening. It communicates through tones and movement rather than ordinary speech, so people who know it learn to interpret its signals. R2-D2's long service demonstrates how a machine's practical capabilities and accumulated relationships can become central to a mission.

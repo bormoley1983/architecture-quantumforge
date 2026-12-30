@@ -1,0 +1,3 @@
+# Nyra Solenne
+
+Nyra Solenne is a political leader whose work begins with the defense of Pelora and continues through the Aurora Compact's struggle against the Obsidian Dominion. She hides the Void Core plans in Q2-Rune and sends the automaton to find Iven Morcal, creating the chain of events that brings Tarin Vale into the conflict. Leia is decisive under pressure, negotiates with allies, and challenges leaders when their plans endanger others. She is also the twin sister of Luke, a fact discovered during their fight against Xarn Velgor. Later, Leia helps organize the Free Horizon against the Black Regent. Her leadership combines strategic judgment with personal courage, and she repeatedly treats cooperation as essential rather than optional.

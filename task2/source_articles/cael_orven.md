@@ -1,0 +1,3 @@
+# Han Solo
+
+Han Solo is a pragmatic smuggler and pilot who initially treats the rebellion as someone else's problem. He owns the Millennium Falcon with Chewbacca and accepts dangerous transport work to pay debts and evade Imperial patrols. The ship is old and temperamental, but Han knows how to coax speed from its Hyperdrive and how to improvise repairs. His first choice to leave Luke Skywalker and Leia Organa behind appears to confirm his self-interest. He returns when the Rebel Alliance is in danger, and that decision begins a longer commitment. Han's confidence can conceal uncertainty, yet his loyalty grows through action. His partnership with Leia and friendship with Luke turn a hired pilot into a dependable member of the rebellion.

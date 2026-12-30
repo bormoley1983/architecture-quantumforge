@@ -1,0 +1,3 @@
+# Orun Raal
+
+Orun Raal is taken from his family as a child and trained as a Dominion trooper for the Black Regent. During a mission on Kharos, he refuses to participate in a massacre and escapes with Selin Jaro. His defection is not a single heroic gesture but the beginning of a difficult change: Orun Raal must learn to trust others and to act for more than his own survival. He helps the Free Horizon, forms a close friendship with Kessa Varin, and confronts the military system that raised him. Orun Raal's knowledge of Black Regent bases and procedures proves useful, while his doubts make him attentive to other conscripts. His choices show that people can reject an institution even when it has shaped their entire life.

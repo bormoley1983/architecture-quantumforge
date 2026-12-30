@@ -1,0 +1,3 @@
+# Jedi
+
+The Jedi Order is a tradition of Force-sensitive guardians who train in study, mediation, and protection. Its members serve the Galactic Republic for generations, but their close relationship with political institutions becomes a weakness when the Republic is transformed from within. Jedi training encourages emotional discipline, yet fear of attachment can also make it difficult for members to recognize one another's needs. Obi-Wan Kenobi and Yoda preserve parts of the tradition after the purge, while Luke Skywalker later questions whether the old order should simply be restored. The Jedi legacy is not a single set of techniques: it includes teachings, failures, relationships, and choices about how power should be used.

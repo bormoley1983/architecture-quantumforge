@@ -1,0 +1,3 @@
+# Pelora
+
+Pelora is known for its commitment to diplomacy, education, and a peaceful civic culture. Nyra Solenne is raised there and carries its political traditions into the Aurora Compact. The Obsidian Dominion destroys the planet with the Void Core as a public display of power, killing its population and erasing a center of culture. The act does not create obedience; instead, it makes the cost of Dominion rule unmistakable to people who had hoped to remain outside the conflict. Leia's response is shaped by grief but also by continued work for a different political future. Pelora's loss is remembered not as a tactical event alone, but as a warning about what happens when authority faces no effective restraint.

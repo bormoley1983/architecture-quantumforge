@@ -1,0 +1,3 @@
+# Raven-wing
+
+The Raven-wing is a versatile Rebel starfighter built for both interception and precision attack. Its four laser cannons and proton torpedoes let a small squadron challenge larger Dominion craft, while its astromech socket provides navigation assistance and helps manage repairs. In attack formation, the wings open into an X shape, improving the fighter's firing arrangement. Pilots still need coordination, clear communication, and a realistic escape plan; equipment cannot compensate for poor tactics. Tarin Vale's trench run against the Void Core becomes the most famous example of the craft's role. X-wings remain useful because they balance speed, protection, and a payload that can threaten strategic targets.

@@ -1,0 +1,3 @@
+# Mossvar
+
+Mossvar is a humid, swamp-covered planet where dense vegetation and dangerous wildlife make travel difficult. Mura Senn chooses it as a hiding place after the Auralis Order is destroyed, partly because its living environment obscures the traces of his presence. Tarin Vale finds little comfort there: the terrain is muddy, supplies are scarce, and the unfamiliar landscape frustrates his impatience. The planet's obscurity allows a teacher to withdraw from political conflict, but isolation can also leave a person detached from events elsewhere. Luke's training on Mossvar mixes practical exercises with visions that reveal his fears. The location becomes inseparable from a lesson about facing inner weakness rather than expecting a comfortable setting for growth.

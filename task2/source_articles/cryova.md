@@ -1,0 +1,3 @@
+# Hoth
+
+Hoth is a frozen planet with severe weather, ice fields, and few natural comforts. The Rebel Alliance establishes Echo Base there because the remote location helps conceal its operations after the Death Star battle. Cold conditions complicate transport, maintenance, and communications, so the base depends on careful preparation and local knowledge. When Imperial forces discover the outpost, the rebels use tow cables and coordinated ground tactics to slow the advancing walkers. The defense buys time for evacuation but cannot hold the position indefinitely. Hoth's campaign demonstrates the difference between winning time and winning territory. A successful retreat requires logistics, clear priorities, and a willingness to leave equipment behind to protect people.

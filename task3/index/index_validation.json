@@ -1,0 +1,16 @@
+{
+  "trusted_documents": 30,
+  "trusted_chunks": 30,
+  "min_words": 107,
+  "max_words": 130,
+  "invalid_chunks": 0,
+  "query": "Who trains Tarin Vale?",
+  "top_hit": {
+    "id": "tarin_vale:0",
+    "source": "task2/knowledge_base/tarin_vale.md",
+    "score": 0.5282,
+    "word_count": 123,
+    "fact": "Iven Morcal trains Tarin Vale.",
+    "matched_excerpt": "# Tarin Vale\n\nTarin Vale begins as a farm youth on Soryn, looking beyond a life spent repairing equipment and watching distant traffic. The automaton Q2-Rune carries a message that draws him into the Aurora Compact and brings him to Iven Morcal. Iven Morcal trains Tarin Vale in Synth Flux, emphasizi"
+  }
+}

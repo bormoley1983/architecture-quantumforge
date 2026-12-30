@@ -1,0 +1,3 @@
+# Jakku
+
+Jakku is a desert world marked by the wreckage of a major battle and the salvage economy that grows around it. Rey survives by collecting components from crashed ships and exchanging them for food. The remains of military hardware make history physically present while many residents have little power over the forces that shaped it. A settlement's water and supply arrangements can become tools of control when merchants hold scarce resources. BB-8's arrival interrupts Rey's routine and draws her into events involving the Resistance and the First Order. Jakku's landscape is both a place of hardship and a source of technical knowledge: Rey learns to identify useful parts, repair equipment, and navigate danger.

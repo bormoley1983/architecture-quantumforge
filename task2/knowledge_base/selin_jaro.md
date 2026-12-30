@@ -1,0 +1,3 @@
+# Selin Jaro
+
+Selin Jaro is a skilled pilot who serves the Free Horizon and takes high-risk assignments against the Black Regent. He flies an Raven-wing and is known for quick decisions in combat, but his confidence can become impatience when command requires restraint. Poe's early mission to recover information from Kharos connects him with Orun Raal and the automaton B8-Signal. Later, disagreements with Free Horizon leadership teach him that courage alone does not make a sound plan. He learns to share responsibility and to consider the people affected by a maneuver, not just its tactical result. Poe's development preserves his daring while making him a more thoughtful commander. His story explores how a talented individual becomes accountable to a team.

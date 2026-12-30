@@ -1,0 +1,3 @@
+# Millennium Falcon
+
+The Millennium Falcon is a heavily modified freighter piloted by Han Solo and co-piloted by Chewbacca. Its exterior looks battered, and its systems often require improvised repair, but its upgraded Hyperdrive gives it exceptional speed on long routes. Hidden compartments help the crew transport passengers or cargo without attracting attention. The ship is not invulnerable: its reliability depends on maintenance, a skilled crew, and Han's willingness to take unconventional routes. The Falcon carries Luke Skywalker and Leia Organa during several pivotal missions, making it a home as well as a vehicle. Its reputation grows from a combination of mechanical modifications, close teamwork, and a pilot who knows when to trust an unlikely plan.
