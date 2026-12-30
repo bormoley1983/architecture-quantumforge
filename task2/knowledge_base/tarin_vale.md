@@ -1,12 +1,3 @@
 # Tarin Vale
 
-Tarin Vale grows up on Soryn and discovers a family connection to the fallen Auralis order.
-
-## Role
-Tarin Vale matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Tarin Vale as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+Tarin Vale begins as a farm youth on Soryn, looking beyond a life spent repairing equipment and watching distant traffic. The automaton Q2-Rune carries a message that draws him into the Aurora Compact and brings him to Iven Morcal. Iven Morcal trains Tarin Vale in Synth Flux, emphasizing patience and attention rather than only combat skill. He later trains with Mura Senn on Mossvar, where a vision warns him that anger can shape his decisions. Luke confronts Xarn Velgor and learns that Vader is his father. Instead of defeating him through hatred, Luke refuses to abandon him. That choice helps break Veyran Mord's hold and makes Luke's story as much about mercy and self-control as about the rebellion's military victories.

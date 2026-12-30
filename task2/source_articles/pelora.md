@@ -1,0 +1,3 @@
+# Alderaan
+
+Alderaan is known for its commitment to diplomacy, education, and a peaceful civic culture. Leia Organa is raised there and carries its political traditions into the Rebel Alliance. The Empire destroys the planet with the Death Star as a public display of power, killing its population and erasing a center of culture. The act does not create obedience; instead, it makes the cost of Imperial rule unmistakable to people who had hoped to remain outside the conflict. Leia's response is shaped by grief but also by continued work for a different political future. Alderaan's loss is remembered not as a tactical event alone, but as a warning about what happens when authority faces no effective restraint.

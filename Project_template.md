@@ -25,3 +25,5 @@ docker compose up --build
 ```
 
 API: `POST http://localhost:8000/ask` с телом `{"query":"..."}`.
+
+Перед генерацией ответа настройте `OPENAI_API_KEY` для hosted API или `OPENAI_BASE_URL` и `OPENAI_MODEL` для OpenAI-compatible локальной модели. Ключ хранится только в переменной окружения, не в репозитории.

@@ -1,12 +1,3 @@
 # Heliox
 
-Heliox is a vertically layered city-world and the political center of the Meridian Concord.
-
-## Role
-Heliox matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Heliox as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+Heliox is a densely developed city-planet whose surface is covered by layers of buildings, transit routes, and government institutions. It serves as the political center of the Meridian Concord and later the Obsidian Dominion, concentrating administration in one place. The Senate chamber makes public debate visible, yet Veyran Mord demonstrates how procedure can be manipulated from within. Beneath the monumental districts are older structures and communities that receive less attention from political leaders. Travel across the planet depends on coordinated traffic systems, while security and information are shaped by central authorities. Heliox represents both the potential of a shared civic center and the risk of placing too much power in institutions far removed from ordinary residents.

@@ -1,12 +1,3 @@
 # Kessa Varin
 
-Kessa Varin is a desert scavenger from Kharos who uncovers a fragment of the lost Auralis legacy.
-
-## Role
-Kessa Varin matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Kessa Varin as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+Kessa Varin grows up on the desert world of Kharos, surviving by scavenging parts from abandoned ships. She meets B8-Signal, whose recorded map and messages connect her to the Free Horizon and to an unfinished conflict with the Black Regent. Kessa Varin discovers an unusual sensitivity to Synth Flux and seeks guidance from Tarin Vale, who has withdrawn after a devastating failure. Her training is difficult because she wants quick certainty about her identity and purpose. Zorik Ren offers answers that would place her under his control, but Kessa Varin rejects that path. She later learns that her family history does not dictate her choices. Kessa Varin's arc is about choosing a community and responsibility for herself, not inheriting a destiny without question.

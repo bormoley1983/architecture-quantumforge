@@ -1,12 +1,3 @@
 # Phaseway
 
-Phaseway is the artificial folding of normal space that allows ships to cross distant systems.
-
-## Role
-Phaseway matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Phaseway as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+Phaseway is a mode of travel that allows ships to cross interstellar distances much faster than ordinary spaceflight. A ship's Phase engine calculates and executes a route, but navigation still depends on reliable charts, working equipment, and awareness of obstacles. Poor planning can turn a short trip into a dangerous one, and mechanical failure may strand a crew far from help. Cael Orven's reputation rests partly on getting the Silver Comet through routes other pilots avoid, though speed never makes the ship immune to risk. Phaseway connects distant communities and enables commerce, military movement, and rescue. Control of routes can therefore have political consequences, especially when blockades restrict who is able to travel.

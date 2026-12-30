@@ -1,0 +1,3 @@
+# Poe Dameron
+
+Poe Dameron is a skilled pilot who serves the Resistance and takes high-risk assignments against the First Order. He flies an X-wing and is known for quick decisions in combat, but his confidence can become impatience when command requires restraint. Poe's early mission to recover information from Jakku connects him with Finn and the droid BB-8. Later, disagreements with Resistance leadership teach him that courage alone does not make a sound plan. He learns to share responsibility and to consider the people affected by a maneuver, not just its tactical result. Poe's development preserves his daring while making him a more thoughtful commander. His story explores how a talented individual becomes accountable to a team.

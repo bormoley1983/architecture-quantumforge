@@ -1,0 +1,3 @@
+# Naboo
+
+Naboo is a world of lakes, green landscapes, and established civic institutions. Its government is led by an elected monarch, and its communities include both human residents and the Gungan people, whose underwater cities have distinct traditions. A Trade Federation blockade creates a crisis that exposes the limits of diplomacy when one party uses economic pressure and military force together. Queen Amidala seeks allies and eventually returns to organize a defense with the Gungans. Cooperation requires acknowledging earlier distrust rather than treating one group as a convenient resource. Naboo's story emphasizes the value of negotiation and local partnership, while also showing that peaceful institutions need practical plans for responding to coercion.

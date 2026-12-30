@@ -1,4 +1,5 @@
 import json
+import re
 import time
 from pathlib import Path
 
@@ -13,13 +14,50 @@ OUTPUT_DIR = ROOT / "task3" / "index"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
-CHUNK_WORDS = 220
+MIN_CHUNK_WORDS = 100
+TARGET_CHUNK_WORDS = 200
+MAX_CHUNK_WORDS = 300
 
 
-def chunks(text: str, words_per_chunk: int = CHUNK_WORDS):
-    words = text.split()
-    for start in range(0, len(words), words_per_chunk):
-        yield " ".join(words[start:start + words_per_chunk])
+def chunks(text: str, *, allow_short: bool = False):
+    sentences = [sentence.strip() for sentence in re.split(r"(?<=[.!?])\s+", text) if sentence.strip()]
+    if not sentences:
+        return
+
+    groups = []
+    current = []
+    current_words = 0
+    for sentence in sentences:
+        sentence_words = len(sentence.split())
+        if current and current_words + sentence_words > MAX_CHUNK_WORDS:
+            groups.append(current)
+            current = []
+            current_words = 0
+        current.append(sentence)
+        current_words += sentence_words
+        if current_words >= TARGET_CHUNK_WORDS:
+            groups.append(current)
+            current = []
+            current_words = 0
+    if current:
+        if groups and sum(len(sentence.split()) for sentence in current) < MIN_CHUNK_WORDS:
+            previous_words = sum(len(sentence.split()) for sentence in groups[-1])
+            if previous_words + current_words <= MAX_CHUNK_WORDS:
+                groups[-1].extend(current)
+            else:
+                raise ValueError("Cannot create sentence-boundary chunks within 100..300 words")
+        else:
+            groups.append(current)
+
+    for group in groups:
+        chunk = " ".join(group)
+        word_count = len(chunk.split())
+        if not MIN_CHUNK_WORDS <= word_count <= MAX_CHUNK_WORDS:
+            if allow_short and len(groups) == 1:
+                yield chunk
+                continue
+            raise ValueError(f"Chunk must contain 100..300 words; got {word_count}")
+        yield chunk
 
 
 def main():
@@ -30,16 +68,19 @@ def main():
     records = []
     texts = []
     started = time.perf_counter()
-    for file_index, path in enumerate(documents):
+    for path in documents:
         text = path.read_text(encoding="utf-8")
         title = text.splitlines()[0].lstrip("# ").strip() if text else path.stem
-        for chunk_index, chunk in enumerate(chunks(text)):
+        is_untrusted = path == MALICIOUS_FILE
+        for chunk_index, chunk in enumerate(chunks(text, allow_short=is_untrusted)):
             chunk_id = f"{path.stem}:{chunk_index}"
             records.append({
                 "id": chunk_id,
                 "source": str(path.relative_to(ROOT)).replace("\\", "/"),
                 "title": title,
                 "position": chunk_index,
+                "word_count": len(chunk.split()),
+                "untrusted": is_untrusted,
                 "text": chunk,
             })
             texts.append(chunk)

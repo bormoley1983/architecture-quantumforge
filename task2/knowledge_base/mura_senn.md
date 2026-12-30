@@ -1,12 +1,3 @@
 # Mura Senn
 
-Mura Senn is an ancient Synth Flux master who teaches restraint on the moss-covered world Mossvar.
-
-## Role
-Mura Senn matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Mura Senn as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+Mura Senn is an ancient Auralis master whose small stature contrasts with his standing in the Auralis Order. During the Sector Wars he serves as a leader of the Meridian Concord, but the fall of the Order forces him into hiding on Mossvar. When Tarin Vale arrives, Mura Senn first tests his patience and humility rather than his strength. Training emphasizes concentration, emotional discipline, and the consequences of acting from fear. Mura Senn's earlier confidence in institutional authority is complicated by the Auralis defeat, and he acknowledges that the Order failed to understand the threat around it. He later advises Luke not to let anger determine his response to Xarn Velgor. Mura Senn's lessons are memorable because they challenge assumptions, not because they promise an easy victory.

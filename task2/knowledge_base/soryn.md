@@ -1,12 +1,3 @@
 # Soryn
 
-Soryn is a desert moon ringed by old mining settlements, with two suns and scarce water.
-
-## Role
-Soryn matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Soryn as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+Soryn is a remote desert world with twin suns, scattered settlements, and harsh stretches of open terrain. Moisture farming and salvage work support many residents, while crime syndicates exploit the distance from central authorities. Tarin Vale grows up on a farm there, where daily repair work gives him practical mechanical skills but few opportunities to travel. Dusthaven Port spaceport brings smugglers, travelers, and bounty hunters into contact. The planet's isolation makes it easy for powerful people to hide, but it also means local residents must depend on one another. Soryn's environment shapes the story's early tone: survival is routine, information travels slowly, and the wider galaxy seems distant until a small automaton changes Luke's plans.

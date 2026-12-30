@@ -1,12 +1,3 @@
 # Silver Comet
 
-The Silver Comet is a fast courier ship whose hidden compartments conceal cargo and personnel.
-
-## Role
-Silver Comet matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Silver Comet as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+The Silver Comet is a heavily modified freighter piloted by Cael Orven and co-piloted by Bronn Kett. Its exterior looks battered, and its systems often require improvised repair, but its upgraded Phase engine gives it exceptional speed on long routes. Hidden compartments help the crew transport passengers or cargo without attracting attention. The ship is not invulnerable: its reliability depends on maintenance, a skilled crew, and Han's willingness to take unconventional routes. The Falcon carries Tarin Vale and Nyra Solenne during several pivotal missions, making it a home as well as a vehicle. Its reputation grows from a combination of mechanical modifications, close teamwork, and a pilot who knows when to trust an unlikely plan.

@@ -1,12 +1,3 @@
 # Veyran Mord
 
-Veyran Mord consolidates the Meridian Concord into the Obsidian Dominion and manipulates the Umbrari.
-
-## Role
-Veyran Mord matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Veyran Mord as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+Veyran Mord rises from political office to become the central authority behind the transformation of the Meridian Concord into the Obsidian Dominion. He presents himself as a defender of order while secretly cultivating the Umbrari and steering the Sector Wars toward emergency rule. His strategy relies on institutions, misinformation, and the gradual isolation of opponents rather than open Synth Flux alone. Veyran Mord manipulates Draven Vale by exploiting his fear of losing people he loves, then gives him the identity of Xarn Velgor. He later oversees the Void Core as a tool of intimidation and seeks to make Tarin Vale a successor. Veyran Mord's power depends on others believing Free Horizon is futile. Vader's final intervention shows that this control is not absolute.

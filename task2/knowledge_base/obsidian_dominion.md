@@ -1,12 +1,3 @@
 # Obsidian Dominion
 
-The Obsidian Dominion is an authoritarian government built from the remnants of the Meridian Concord.
-
-## Role
-Obsidian Dominion matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Obsidian Dominion as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+The Galactic Obsidian Dominion replaces the Concord after a manufactured crisis and consolidates authority around Veyran Mord. It governs through military occupation, surveillance, and the promise that centralized control will prevent further instability. The Void Core is its most visible instrument of coercion, but bureaucratic pressure and local garrisons affect daily life across the galaxy. Dominion institutions reward compliance and punish dissent, making it difficult for citizens to organize openly. The Obsidian Dominion's apparent strength depends on logistics and fear; both can be disrupted when communities share information and coordinate Free Horizon. Its collapse is not immediate after one battle, and the transition that follows requires political work as well as military victory.

@@ -1,12 +1,3 @@
 # Viridia
 
-Viridia is a forest moon inhabited by the treefolk and used as a hidden compact base.
-
-## Role
-Viridia matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Viridia as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+Viridia is a forest moon covered by dense woodland and inhabited by the Treefolk, whose communities understand the terrain better than visiting armies. The Obsidian Dominion builds a shield generator there to protect the second Void Core, placing a strategic installation in an environment it does not fully control. Cael Orven's team seeks local assistance, and the Treefolk use traps and knowledge of the forest to challenge better-equipped troops. The battle shows how technology can fail when its operators underestimate people and surroundings. Viridia's forest is not merely scenery: paths, trees, and community cooperation shape the outcome. The victory depends on alliances across different groups rather than on a single weapon or heroic action.

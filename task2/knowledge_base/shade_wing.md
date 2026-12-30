@@ -1,12 +1,3 @@
 # Shade-wing
 
-The Shade-wing is a mass-produced interceptor used by the Obsidian Dominion in tight formation.
-
-## Role
-Shade-wing matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Shade-wing as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+The Shade-wing is a compact Dominion interceptor recognizable by its paired solar panels and spherical cockpit. It is designed for speed and mass deployment, not long independent journeys: standard versions lack a Phase engine and rely on a carrier or nearby base. That limitation reflects Dominion doctrine, which values centralized logistics and numerical advantage. The cockpit gives the pilot limited protection, and the craft's short-range weapons reward disciplined formation flying. Rebel pilots can exploit weaknesses when TIEs are separated from support or drawn into unfavorable terrain. The fighter's sound and silhouette are used to make Dominion presence feel immediate. Its design shows how a machine can reflect the priorities and assumptions of the organization that fields it.

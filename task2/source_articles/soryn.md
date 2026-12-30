@@ -1,0 +1,3 @@
+# Tatooine
+
+Tatooine is a remote desert world with twin suns, scattered settlements, and harsh stretches of open terrain. Moisture farming and salvage work support many residents, while crime syndicates exploit the distance from central authorities. Luke Skywalker grows up on a farm there, where daily repair work gives him practical mechanical skills but few opportunities to travel. Mos Eisley spaceport brings smugglers, travelers, and bounty hunters into contact. The planet's isolation makes it easy for powerful people to hide, but it also means local residents must depend on one another. Tatooine's environment shapes the story's early tone: survival is routine, information travels slowly, and the wider galaxy seems distant until a small droid changes Luke's plans.

@@ -1,12 +1,3 @@
 # Kharos
 
-Kharos is a salvage-covered desert world abandoned after the collapse of an orbital fleet.
-
-## Role
-Kharos matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Kharos as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+Kharos is a desert world marked by the wreckage of a major battle and the salvage economy that grows around it. Kessa Varin survives by collecting components from crashed ships and exchanging them for food. The remains of military hardware make history physically present while many residents have little power over the forces that shaped it. A settlement's water and supply arrangements can become tools of control when merchants hold scarce resources. B8-Signal's arrival interrupts Kessa Varin's routine and draws her into events involving the Free Horizon and the Black Regent. Kharos's landscape is both a place of hardship and a source of technical knowledge: Kessa Varin learns to identify useful parts, repair equipment, and navigate danger.

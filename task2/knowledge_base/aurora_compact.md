@@ -1,12 +1,3 @@
 # Aurora Compact
 
-The Aurora Compact is a decentralized resistance movement defending regional self-rule.
-
-## Role
-Aurora Compact matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Aurora Compact as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+The Aurora Compact brings together local groups that oppose the Obsidian Dominion for different reasons. Its members share intelligence, supplies, and military operations, but they do not always agree on strategy or priorities. The alliance's decentralized structure makes it harder for the Obsidian Dominion to remove every leader at once, while also making communication and coordination challenging. Nyra Solenne helps turn scattered Free Horizon into an organized movement, and pilots such as Tarin Vale carry out missions that depend on many unseen contributors. The destruction of the Void Core becomes a major victory, yet the alliance still must build legitimate institutions afterward. Its strength comes from cooperation among people who retain their own communities and viewpoints.

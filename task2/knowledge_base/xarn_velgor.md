@@ -1,12 +1,3 @@
 # Xarn Velgor
 
-A former star pilot transformed by Synth Flux, Xarn Velgor serves the Obsidian Dominion as its most feared enforcer.
-
-## Role
-Xarn Velgor matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Xarn Velgor as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+Xarn Velgor was once Draven Vale, a gifted pilot whose fear of loss made him vulnerable to Veyran Mord's promises. After falling to the Umbrari, he became an enforcer of the Obsidian Dominion and hunted the Aurora Compact. His black armor sustained injuries from an earlier duel, while his mechanical breathing became an unmistakable warning. Vader's pursuit of Tarin Vale complicates his service to the Emperor: Luke is his son, and their conflict exposes the person beneath the title. The Void Core's destruction and later confrontations gradually weaken the Emperor's control over him. Vader ultimately turns against Veyran Mord to save Luke, accepting the cost of that choice. His history links political violence, family loyalty, and the possibility that a feared opponent can change.

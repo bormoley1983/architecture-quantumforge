@@ -1,0 +1,3 @@
+# Hyperspace
+
+Hyperspace is a mode of travel that allows ships to cross interstellar distances much faster than ordinary spaceflight. A ship's hyperdrive calculates and executes a route, but navigation still depends on reliable charts, working equipment, and awareness of obstacles. Poor planning can turn a short trip into a dangerous one, and mechanical failure may strand a crew far from help. Han Solo's reputation rests partly on getting the Millennium Falcon through routes other pilots avoid, though speed never makes the ship immune to risk. Hyperspace connects distant communities and enables commerce, military movement, and rescue. Control of routes can therefore have political consequences, especially when blockades restrict who is able to travel.

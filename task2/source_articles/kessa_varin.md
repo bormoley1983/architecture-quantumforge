@@ -1,0 +1,3 @@
+# Rey
+
+Rey grows up on the desert world of Jakku, surviving by scavenging parts from abandoned ships. She meets BB-8, whose recorded map and messages connect her to the Resistance and to an unfinished conflict with the First Order. Rey discovers an unusual sensitivity to the Force and seeks guidance from Luke Skywalker, who has withdrawn after a devastating failure. Her training is difficult because she wants quick certainty about her identity and purpose. Kylo Ren offers answers that would place her under his control, but Rey rejects that path. She later learns that her family history does not dictate her choices. Rey's arc is about choosing a community and responsibility for herself, not inheriting a destiny without question.

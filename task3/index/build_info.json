@@ -3,6 +3,6 @@
   "dimensions": 384,
   "documents": 31,
   "chunks": 31,
-  "generation_seconds": 0.328,
+  "generation_seconds": 2.419,
   "index_file": "faiss.index"
 }

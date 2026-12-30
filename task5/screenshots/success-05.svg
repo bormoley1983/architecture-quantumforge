@@ -5,8 +5,8 @@
   <text x="80" y="170" font-family="Arial" font-size="22" fill="#37474f">Q: Who pilots the Silver Comet?</text>
   <foreignObject x="80" y="210" width="940" height="260">
     <div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Arial;font-size:24px;color:#263238">
-      A: # Silver Comet The Silver Comet is a fast courier ship whose hidden compartments conceal cargo and personnel. ## Role Silver Comet matters to the conflict because its history connects migration, leadership and the control of Synth Flux.
+      A: Cael Orven pilots the Silver Comet.
     </div>
   </foreignObject>
-  <text x="80" y="520" font-family="Arial" font-size="18" fill="#455a64">Sources: task2/knowledge_base/silver_comet.md, task2/knowledge_base/cael_orven.md, task2/knowledge_base/selin_jaro.md</text>
+  <text x="80" y="520" font-family="Arial" font-size="18" fill="#455a64">Sources: task2/knowledge_base/silver_comet.md</text>
 </svg>

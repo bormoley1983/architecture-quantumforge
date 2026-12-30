@@ -1,12 +1,3 @@
 # Void Core
 
-The Void Core is a mobile battlestar carrying a planet-scale particle beam and a rotating garrison.
-
-## Role
-Void Core matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Void Core as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+The Void Core is an immense Dominion battle station designed to destroy a planet with a concentrated superlaser. Its size, military garrison, and ability to travel between systems make it both a weapon and a political threat. The Obsidian Dominion expects fear to discourage Free Horizon, but the station's scale also creates vulnerabilities: maintenance routes, exposed exhaust infrastructure, and dependence on centralized command. Rebel intelligence obtains technical plans and identifies a narrow attack path. Tarin Vale joins the assault and uses Synth Flux to make a difficult shot after conventional targeting fails. The station is destroyed, demonstrating that a smaller Synth Flux can defeat a seemingly invulnerable system when it studies the design carefully and coordinates its actions.

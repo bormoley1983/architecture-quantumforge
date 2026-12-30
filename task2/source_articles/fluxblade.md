@@ -1,0 +1,3 @@
+# lightsaber
+
+A lightsaber is an energy weapon built around a contained plasma blade and a focusing crystal. Jedi traditionally carry one as a tool of defense, although the weapon's lethality demands careful training and restraint. Construction is personal: a practitioner must understand the hilt, crystal, and controls before using the blade safely. The color of a blade does not by itself determine a person's ethics or rank. Training requires awareness of distance and movement because a small mistake can cause severe injury. Obi-Wan Kenobi passes a lightsaber to Luke Skywalker as part of a broader introduction to his family history. The weapon's symbolism comes from the responsibility attached to wielding it, not simply from its appearance.

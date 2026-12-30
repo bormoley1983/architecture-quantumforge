@@ -1,12 +1,3 @@
 # Q2-Rune
 
-Q2-Rune is an archive automaton carrying encrypted star charts and technical records.
-
-## Role
-Q2-Rune matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Q2-Rune as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+Q2-Rune is an astromech automaton designed to assist starship crews with navigation, repair, and access to electronic systems. Its compact body can carry tools and recorded data, allowing it to work in places too small or dangerous for a person. Q2-Rune transports a message from Nyra Solenne to Iven Morcal and later carries technical plans needed by the Aurora Compact. The automaton's resourcefulness often changes a situation before its human companions understand what is happening. It communicates through tones and movement rather than ordinary speech, so people who know it learn to interpret its signals. Q2-Rune's long service demonstrates how a machine's practical capabilities and accumulated relationships can become central to a mission.

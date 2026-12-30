@@ -1,12 +1,3 @@
 # Nyra Solenne
 
-Nyra Solenne is a diplomatic leader of the Aurora Compact and the twin of Tarin Vale.
-
-## Role
-Nyra Solenne matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Nyra Solenne as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+Nyra Solenne is a political leader whose work begins with the defense of Pelora and continues through the Aurora Compact's struggle against the Obsidian Dominion. She hides the Void Core plans in Q2-Rune and sends the automaton to find Iven Morcal, creating the chain of events that brings Tarin Vale into the conflict. Leia is decisive under pressure, negotiates with allies, and challenges leaders when their plans endanger others. She is also the twin sister of Luke, a fact discovered during their fight against Xarn Velgor. Later, Leia helps organize the Free Horizon against the Black Regent. Her leadership combines strategic judgment with personal courage, and she repeatedly treats cooperation as essential rather than optional.

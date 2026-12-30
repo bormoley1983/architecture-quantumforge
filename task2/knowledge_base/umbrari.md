@@ -1,12 +1,3 @@
 # Umbrari
 
-The Umbrari seek power through fear and conversion of Synth Flux into a tool of domination.
-
-## Role
-Umbrari matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Umbrari as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+The Umbrari are practitioners who seek to use Synth Flux through domination, fear, and personal ambition. Their history includes conflict with the Auralis, but their most effective strategy is often political influence rather than open confrontation. Veyran Mord conceals his identity while building authority inside the Concord, then uses emergency powers to create the Obsidian Dominion. The Umbrari emphasis on a master and apprentice concentrates knowledge and power in a narrow chain of command. That structure can create intense loyalty but also invites betrayal when an apprentice sees an opportunity to replace a master. Xarn Velgor's eventual choice against Veyran Mord exposes the contradiction at the heart of Umbrari control: coercion may secure obedience, but it cannot guarantee lasting allegiance.

@@ -1,0 +1,3 @@
+# Leia Organa
+
+Leia Organa is a political leader whose work begins with the defense of Alderaan and continues through the Rebel Alliance's struggle against the Empire. She hides the Death Star plans in R2-D2 and sends the droid to find Obi-Wan Kenobi, creating the chain of events that brings Luke Skywalker into the conflict. Leia is decisive under pressure, negotiates with allies, and challenges leaders when their plans endanger others. She is also the twin sister of Luke, a fact discovered during their fight against Darth Vader. Later, Leia helps organize the Resistance against the First Order. Her leadership combines strategic judgment with personal courage, and she repeatedly treats cooperation as essential rather than optional.

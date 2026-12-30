@@ -1,12 +1,3 @@
-# Auralis Order
+# Auralis
 
-The Auralis Order is a network of Synth Flux practitioners committed to knowledge, mediation and defense.
-
-## Role
-Auralis Order matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Auralis Order as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+The Auralis Order is a tradition of Synth Flux-sensitive guardians who train in study, mediation, and protection. Its members serve the Meridian Concord for generations, but their close relationship with political institutions becomes a weakness when the Concord is transformed from within. Auralis training encourages emotional discipline, yet fear of attachment can also make it difficult for members to recognize one another's needs. Iven Morcal and Mura Senn preserve parts of the tradition after the purge, while Tarin Vale later questions whether the old order should simply be restored. The Auralis legacy is not a single set of techniques: it includes teachings, failures, relationships, and choices about how power should be used.

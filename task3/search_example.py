@@ -23,4 +23,4 @@ def search(query: str, k: int = 3):
 
 
 if __name__ == "__main__":
-    print(json.dumps(search("What planet is Xarn Velgor connected to?", 3), ensure_ascii=False, indent=2))
+    print(json.dumps(search("Who trains Tarin Vale?", 3), ensure_ascii=False, indent=2))

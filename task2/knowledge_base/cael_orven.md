@@ -1,12 +1,3 @@
 # Cael Orven
 
-Cael Orven pilots the Silver Comet and joins the Aurora Compact after smuggling cargo across Heliox.
-
-## Role
-Cael Orven matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Cael Orven as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+Cael Orven is a pragmatic smuggler and pilot who initially treats the rebellion as someone else's problem. He owns the Silver Comet with Bronn Kett and accepts dangerous transport work to pay debts and evade Dominion patrols. The ship is old and temperamental, but Han knows how to coax speed from its Phase engine and how to improvise repairs. His first choice to leave Tarin Vale and Nyra Solenne behind appears to confirm his self-interest. He returns when the Aurora Compact is in danger, and that decision begins a longer commitment. Han's confidence can conceal uncertainty, yet his loyalty grows through action. His partnership with Leia and friendship with Luke turn a hired pilot into a dependable member of the rebellion.

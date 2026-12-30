@@ -12,6 +12,8 @@ python task3/build_index.py
 python task4/rag_bot.py
 ```
 
+Перед вопросами настройте `OPENAI_API_KEY` либо `OPENAI_BASE_URL`/`OPENAI_MODEL` для OpenAI-compatible локальной модели; подробности — в [task4/README.md](task4/README.md).
+
 Через Docker:
 
 ```bash
@@ -23,9 +25,9 @@ docker compose up --build
 | Задание | Описание решения | Результат |
 |---|---|---|
 | [Задание 1](docs/internal/walkthrough-task1.md) | Сравнение LLM, embeddings и векторных БД; выбор конфигурации сервера | [Отчёт](task1/report.md) |
-| [Задание 2](docs/internal/walkthrough-task2.md) | Подготовка 30+ документов из мира Nova Meridian и словаря замен | [База знаний](task2/knowledge_base), [термины](task2/terms_map.json) |
-| [Задание 3](docs/internal/walkthrough-task3.md) | Построение FAISS-индекса на 384-мерных embeddings | [Индекс](task3/index), [скрипт сборки](task3/build_index.py) |
-| [Задание 4](docs/internal/walkthrough-task4.md) | RAG-пайплайн с Few-shot, кратким Chain-of-Thought и FastAPI/REPL | [RAG-бот](task4/rag_bot.py), [описание](task4/README.md) |
+| [Задание 2](docs/internal/walkthrough-task2.md) | Преобразование 30 source-карточек с применением словаря замен | [Исходники](task2/source_articles), [база знаний](task2/knowledge_base), [термины](task2/terms_map.json) |
+| [Задание 3](docs/internal/walkthrough-task3.md) | Построение FAISS-индекса с чанками 100–300 слов и проверкой retrieval | [Индекс и валидация](task3/index), [сборка](task3/build_index.py) |
+| [Задание 4](docs/internal/walkthrough-task4.md) | RAG-пайплайн с Few-shot, приватным reasoning и настраиваемым LLM API | [RAG-бот](task4/rag_bot.py), [описание и настройка](task4/README.md) |
 | [Задание 5](docs/internal/walkthrough-task5.md) | Prompt-injection демонстрация и post-фильтрация | [Лог](task5/demo_log.txt), [результаты](task5/demo_results.json), [скриншоты](task5/screenshots) |
 
 ## Walkthrough

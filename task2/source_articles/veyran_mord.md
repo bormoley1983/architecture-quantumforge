@@ -1,0 +1,3 @@
+# Palpatine
+
+Palpatine rises from political office to become the central authority behind the transformation of the Galactic Republic into the Empire. He presents himself as a defender of order while secretly cultivating the Sith and steering the Clone Wars toward emergency rule. His strategy relies on institutions, misinformation, and the gradual isolation of opponents rather than open force alone. Palpatine manipulates Anakin Skywalker by exploiting his fear of losing people he loves, then gives him the identity of Darth Vader. He later oversees the Death Star as a tool of intimidation and seeks to make Luke Skywalker a successor. Palpatine's power depends on others believing resistance is futile. Vader's final intervention shows that this control is not absolute.

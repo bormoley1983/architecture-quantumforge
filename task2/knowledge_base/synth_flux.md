@@ -1,12 +1,3 @@
 # Synth Flux
 
-Synth Flux is an energy field cultivated by Auralis and Umbrari practitioners to guide perception and action.
-
-## Role
-Synth Flux matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Synth Flux as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+Synth Flux is an energy field that connects living beings and can be perceived by people with unusual sensitivity. Auralis teachings frame it as a responsibility that requires discipline, empathy, and attention to life beyond oneself. The Umbrari instead seek to bend it toward personal power, often intensifying fear and anger. Synth Flux does not remove uncertainty or guarantee success; Tarin Vale's training shows how distraction and impatience can distort judgment. Different teachers explain it through experience rather than a single technical formula. Its influence appears in perception, reflexes, and a sense of connection, but the ethical choices of a practitioner remain their own. The conflict over Synth Flux mirrors the wider struggle between service and domination.

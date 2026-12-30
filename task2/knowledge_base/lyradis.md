@@ -1,12 +1,3 @@
 # Lyradis
 
-Lyradis is a peaceful lake planet whose royal palace becomes the birthplace of the Meridian reforms.
-
-## Role
-Lyradis matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Lyradis as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+Lyradis is a world of lakes, green landscapes, and established civic institutions. Its government is led by an elected monarch, and its communities include both human residents and the Gungan people, whose underwater cities have distinct traditions. A Outer Trade Guild blockade creates a crisis that exposes the limits of diplomacy when one party uses economic pressure and military Synth Flux together. Queen Nalia seeks allies and eventually returns to organize a defense with the Gungans. Cooperation requires acknowledging earlier distrust rather than treating one group as a convenient resource. Lyradis's story emphasizes the value of negotiation and local partnership, while also showing that peaceful institutions need practical plans for responding to coercion.

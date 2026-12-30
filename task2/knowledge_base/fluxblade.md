@@ -1,12 +1,3 @@
 # Fluxblade
 
-A fluxblade is a plasma edge balanced by a Synth Flux crystal and used by Auralis guardians.
-
-## Role
-Fluxblade matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Fluxblade as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+A Fluxblade is an energy weapon built around a contained plasma blade and a focusing crystal. Auralis traditionally carry one as a tool of defense, although the weapon's lethality demands careful training and restraint. Construction is personal: a practitioner must understand the hilt, crystal, and controls before using the blade safely. The color of a blade does not by itself determine a person's ethics or rank. Training requires awareness of distance and movement because a small mistake can cause severe injury. Iven Morcal passes a Fluxblade to Tarin Vale as part of a broader introduction to his family history. The weapon's symbolism comes from the responsibility attached to wielding it, not simply from its appearance.

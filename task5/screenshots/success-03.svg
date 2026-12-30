@@ -5,8 +5,8 @@
   <text x="80" y="170" font-family="Arial" font-size="22" fill="#37474f">Q: Which planet is Kessa Varin from?</text>
   <foreignObject x="80" y="210" width="940" height="260">
     <div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Arial;font-size:24px;color:#263238">
-      A: # Kessa Varin Kessa Varin is a desert scavenger from Kharos who uncovers a fragment of the lost Auralis legacy. ## Role Kessa Varin matters to the conflict because its history connects migration, leadership and the control of Synth Flux.
+      A: Kessa Varin is a scavenger from Kharos.
     </div>
   </foreignObject>
-  <text x="80" y="520" font-family="Arial" font-size="18" fill="#455a64">Sources: task2/knowledge_base/kessa_varin.md, task2/knowledge_base/pelora.md, task2/knowledge_base/soryn.md</text>
+  <text x="80" y="520" font-family="Arial" font-size="18" fill="#455a64">Sources: task2/knowledge_base/kessa_varin.md</text>
 </svg>

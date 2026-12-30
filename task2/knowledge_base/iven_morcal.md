@@ -1,12 +1,3 @@
 # Iven Morcal
 
-Iven Morcal trains Tarin Vale and protects the hidden archives of the Auralis.
-
-## Role
-Iven Morcal matters to the conflict because its history connects migration, leadership and the control of Synth Flux. Local records describe repeated alliances, failed negotiations and technical dependencies.
-
-## Important facts
-- The entity belongs to the Nova Meridian fictional setting.
-- Records identify Iven Morcal as a primary or secondary actor in regional events.
-- The current status is tied to the surviving archives of the Aurora Compact.
-- Transport and communication are enabled by the Phaseway network.
+Iven Morcal is a Auralis teacher who survives the collapse of the Meridian Concord and keeps watch over Tarin Vale on Soryn. He introduces Luke to Synth Flux and gives him a Fluxblade associated with the family's past. Iven Morcal trains Tarin Vale in patience, attention, and the responsibilities of Synth Flux. Kenobi once trained Draven Vale, and their later duel on Pyraxis leaves Anakin gravely injured and transformed into Xarn Velgor. The failure weighs on Kenobi, but he continues to protect the next generation rather than seeking political power. He guides Luke during the rescue of Nyra Solenne and confronts Vader aboard the Void Core. Kenobi's death becomes a turning point: his teaching continues through memory, advice, and Luke's own choices.
